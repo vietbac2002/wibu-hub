@@ -4,7 +4,6 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge"
 import { useEffect, useState } from "react"
 import { getAnimeByQuery, getTopAnime } from "@/services/anime-service"
-import Search from "@/components/search"
 
 export default function FeaturedSection() {
 
@@ -46,9 +45,8 @@ export default function FeaturedSection() {
         </p>
       </div>
 
-      <Search animes={animes} query={query} setQuery={setQuery} />
       <section>
-        <h2 className="text-3xl font-bold mb-6 text-primary">Featured Anime</h2>
+        <h2 className="text-3xl font-bold mb-6 text-primary">Popular Anime</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {topAnime.map((anime: any, index) => (
             <Card
@@ -60,7 +58,7 @@ export default function FeaturedSection() {
                 <img
                   src={anime.images?.jpg?.large_image_url || "/placeholder.svg"}
                   alt={anime.title}
-                  className="w-full h-48 object-cover rounded-t-lg"
+                  className="w-full h-50 object-cover rounded-t-lg"
                 />
               </CardHeader>
               <CardContent className="p-4">
@@ -83,10 +81,10 @@ export default function FeaturedSection() {
         </div>
       </section>
 
-      <section>
+      {/* <section>
         <h2 className="text-3xl font-bold mb-6 text-primary">Featured Manga</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* {featuredManga.map((manga, index) => (
+          {featuredManga.map((manga, index) => (
             <Card key={index} className="hover:scale-105 transition-transform duration-300">
               <CardContent className="p-6 flex gap-4">
                 <img
@@ -118,9 +116,9 @@ export default function FeaturedSection() {
                 </div>
               </CardContent>
             </Card>
-          ))} */}
+          ))}
         </div>
-      </section>
+      </section> */}
     </div>
   )
 }

@@ -3,7 +3,6 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { useEffect, useState } from "react"
 import { getRecommendations } from "@/services/recommend-service"
-import { Command, CommandInput, CommandList, CommandEmpty } from "@/components/ui/command"
 import { getAnimeByQuery } from "@/services/anime-service"
 import { Badge } from "@/components/ui/badge"
 
@@ -20,18 +19,7 @@ export default function AnimePage() {
         fetchAnimeRecommend();
     }, [])
 
-    useEffect(() => {
-        const fetchAnimes = async () => {
-            if (query.length > 2) {
-                const response = await getAnimeByQuery(query);
-                setAnimes(response);
-            } else {
-                setAnimes([])
-            }
-        }
-
-        fetchAnimes();
-    }, [query])
+    
 
 
 
