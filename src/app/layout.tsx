@@ -15,8 +15,19 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Timeline Anime",
-  description: "Build your timeline of anime",
+  title: "OtakuHub",
+  description: "Theo dõi anime theo cách của bạn",
+  icons: {
+    icon: [
+      { url: "/images/logo.png", type: "image/png", sizes: "32x32" }
+    ],
+    shortcut: [
+      { url: "/images/logo.png", type: "image/png", sizes: "32x32" }
+    ],
+    apple: [
+      { url: "/images/logo.png", type: "image/png", sizes: "180x180" }
+    ]
+  }
 };
 
 export default function RootLayout({
@@ -29,7 +40,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Navigation  />
+        <Navigation />
         <main className="ml-64 p-8">
           {/* {renderSection()} */}
           {children}

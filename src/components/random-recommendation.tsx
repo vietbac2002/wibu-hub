@@ -166,7 +166,7 @@ export default function RandomRecommendation() {
                             Finding...
                         </span>
                     ) : (
-                        "🎲 Random Recommendation"
+                        "🎲"
                     )}
                 </Button>
             </div>

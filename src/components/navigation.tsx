@@ -9,7 +9,6 @@ export default function Navigation() {
     const navItems = [
         { id: "/", label: "Home", icon: "🏠" },
         { id: "anime", label: "Anime", icon: "📺" },
-        { id: "manga", label: "Manga", icon: "📚" },
         { id: "community", label: "Community", icon: "👥" },
         { id: "contact", label: "Contact", icon: "📧" },
         {

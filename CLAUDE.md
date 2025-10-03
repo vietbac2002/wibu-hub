@@ -1,0 +1,1 @@
+read code base then explain project includes features, tech stack, how to run project
